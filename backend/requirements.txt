@@ -1,3 +1,7 @@
-# 第 1 周任务 2 最小依赖（零多余包，后续按任务逐步增补）
+# 第 1 周最小依赖（任务 2 + 任务 3，零多余包）
 fastapi>=0.115.0,<1.0.0
 uvicorn>=0.32.0,<1.0.0
+# 调用 GitHub REST API 的现代 HTTP 客户端
+httpx>=0.28.0,<1.0.0
+# 从本地 .env 加载环境变量（GITHUB_TOKEN / LLM_API_KEY）
+python-dotenv>=1.0.1,<2.0.0
